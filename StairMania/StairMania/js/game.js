@@ -180,7 +180,7 @@ function menu() {
     drawOverlay();
 
     drawText('STAIR', c.width / 2, 220, 72, '#ffffff', 'center');
-    drawText('MANIA', c.width / 2, 290, 72, '#7575CF.', 'center');
+    drawText('MANIA', c.width / 2, 290, 72, '#CCCCFF', 'center');
 
     drawButton(menuButtons[0], menuButtons[0].label);
     drawButton(menuButtons[1], menuButtons[1].label);
@@ -489,17 +489,15 @@ function lose() {
     }
 }
 
-// 13. DRAW THE BACKGROUND
-// -----------------------------------------------------
 
-// This function draws the dark background and stars.
+//This function draws the dark background and stars.
 
 function drawSky() {
 
     ctx.fillStyle = '#090b25';
     ctx.fillRect(0, 0, c.width, c.height);
 
-    ctx.fillStyle = '#DCDCDC';
+    ctx.fillStyle = '#CCCCFF';
 
     for (var i = 0; i < 48; i++) {
 
@@ -689,7 +687,7 @@ function drawText(text, x, y, size, color, align) {
 
 function drawButton(button, label) {
 
-    ctx.fillStyle = '#DCDCDC';
+    ctx.fillStyle = '#CCCCFF';
     ctx.strokeStyle = '#18233a';
     ctx.lineWidth = 4;
 

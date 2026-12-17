@@ -207,3 +207,7 @@ canvas {
   #instructions { width: min(1000px, 100%); margin-top: 0; }
   .touch-controls { display: flex; }
 }
+
+.brand h1 span {
+  color: #CCCCFF;
+}
