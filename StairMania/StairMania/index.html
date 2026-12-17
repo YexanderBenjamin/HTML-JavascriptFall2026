@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Stair Mania</title>
+</head>
+<body>
+  <main class="page">
+    <section class="game-area">
+      <div class="brand">
+        <div>
+          <h1>STAIR <span>MANIA</span></h1>
+        </div>
+      </div>
+      <div class="canvas-shell">
+        <canvas width="1000" height="650" aria-label="Stair Mania platform game"></canvas>
+        <div class="touch-controls" aria-label="Touch controls">
+          <button id="leftBtn" aria-label="Move left">‹</button>
+          <button id="rightBtn" aria-label="Move right">›</button>
+        </div>
+      </div>
+    </section>
+    <aside id="instructions">
+      <h2>How to play</h2>
+      <p>Press A or D to move between each tile. Reach the crown to win.</p>
+      <p>Choose the 100-tile climb or see how far you can go in Infinite mode.</p>
+      <h3>Controls</h3>
+      <ul>
+        <li><b>A / D</b></li>
+      </ul>
+    </aside>
+  </main>
+  <div class="hidden"><img src="images/mrt.jpg" alt="" id="default"></div>
+  <script src="js/utility.js"></script>
+  <script src="js/controls.js"></script>
+  <script src="js/GameObject.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+* { box-sizing: border-box; }
+
+:root {
+  --ink: #18233a;
+  --paper: #f7f8f2;
+  --yellow: #ffcf48;
+  --coral: #ff6b52;
+  --mint: #64d6bd;
+  --purple: #6d62d9;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 26px;
+  color: var(--ink);
+  background:
+    #15162e;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page {
+  max-width: 1360px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 24px;
+}
+
+.game-area { width: 1000px; flex: 0 0 1000px; }
+
+.brand {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px 12px;
+}
+
+.eyebrow, .panel-kicker {
+  margin: 0 0 2px;
+  color: #89909b;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 38px;
+  line-height: .9;
+  letter-spacing: -2px;
+  transform: skew(-5deg);
+}
+
+h1 span { color: var(--coral); }
+
+.live-badge {
+  border: 2px solid #dde1d8;
+  border-radius: 999px;
+  padding: 9px 13px;
+  background: rgba(255,255,255,.75);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.live-badge i {
+  width: 8px;
+  height: 8px;
+  display: inline-block;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: var(--coral);
+  box-shadow: 0 0 0 4px rgba(255,107,82,.12);
+}
+
+.canvas-shell {
+  position: relative;
+  width: 1000px;
+  overflow: hidden;
+  border: 5px solid var(--ink);
+  border-radius: 22px;
+  background: #a6dcdd;
+  box-shadow: 12px 12px 0 rgba(24,35,58,.12);
+}
+
+canvas {
+  display: block;
+  width: 1000px;
+  height: 650px;
+  max-width: 100%;
+}
+
+.touch-controls {
+  display: none;
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  justify-content: flex-start;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.touch-controls button {
+  width: 52px;
+  height: 52px;
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  background: rgba(255,255,255,.88);
+  color: var(--ink);
+  font-size: 27px;
+  font-weight: 900;
+  pointer-events: auto;
+  touch-action: none;
+}
+
+.touch-controls button:last-child {
+  width: 52px;
+}
+
+#instructions {
+  width: 280px;
+  margin-top: 82px;
+  padding: 20px;
+  border: 3px solid var(--ink);
+  border-radius: 18px;
+  background: var(--paper);
+  box-shadow: 8px 8px 0 rgba(24,35,58,.11);
+}
+
+#instructions h2 {
+  margin: 4px 0 10px;
+  font-size: 22px;
+  text-transform: uppercase;
+}
+
+#instructions h3 {
+  margin: 18px 0 8px;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+#instructions p { margin: 8px 0; line-height: 1.45; font-size: 13px; }
+#instructions ul { margin: 0; padding: 0; list-style: none; }
+#instructions li {
+  display: flex;
+  justify-content: flex-start;
+  margin: 7px 0;
+  font-size: 12px;
+}
+#instructions li b {
+  min-width: 58px;
+  color: var(--purple);
+}
+
+.power-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+  padding: 8px;
+  border: 2px solid #e2e5dc;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.power-card p { margin: 0; }
+.power-card b, .power-card small { display: block; }
+.power-card small { margin-top: 2px; color: #92989e; }
+
+.pickup {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.boost { background: var(--yellow); }
+.guard { background: var(--mint); }
+
+.tip {
+  margin-top: 16px !important;
+  padding: 12px 0 0;
+  border-top: 2px dashed #dde1d8;
+  color: #737b86;
+  font-weight: 800;
+}
+
+.hidden { display: none; }
+
+@media (max-width: 1380px) {
+  body { padding: 16px; }
+  .page { flex-direction: column; align-items: center; }
+  .game-area { width: min(1000px, 100%); flex-basis: auto; }
+  .canvas-shell { width: 100%; }
+  canvas { width: 100%; height: auto; }
+  #instructions { width: min(1000px, 100%); margin-top: 0; }
+  .touch-controls { display: flex; }
+}
